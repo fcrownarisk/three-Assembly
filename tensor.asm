@@ -105,15 +105,26 @@ smallztensor_smallztensor8: dd 8,8,8, 0,8,0, 8,8,8
 smallztensor_smallztensor9: dd 9,9,9, 0,9,0, 9,9,9
 
 ; ---------- onetenor function arrays (3x3) ----------
-onetenor_onetenor1: dd 1,2,3, 4,5,6, 7,8,9
+onetenor_onetensor1: dd 1,2,3, 4,5,6, 7,8,9
 onetenor_onetensor2: dd 9,1,2, 3,4,5, 6,7,8
 onetenor_onetensor3: dd 8,9,1, 2,3,4, 5,6,7
 onetenor_onetensor4: dd 7,8,9, 1,2,3, 4,5,6
 onetenor_onetensor5: dd 6,7,8, 9,1,2, 3,4,5
 onetenor_onetensor6: dd 5,6,7, 8,9,1, 2,3,4
 onetenor_onetensor7: dd 4,5,6, 7,8,9, 1,2,3
-onetenor_onetnsor8: dd 3,4,5, 6,7,8, 9,1,2
+onetenor_onetensor8: dd 3,4,5, 6,7,8, 9,1,2
 onetenor_onetensor9: dd 2,3,4, 5,6,7, 8,9,1
+
+; ---------- ninetenor function arrays (3x3) ----------
+ninetenor_ninetensor1: dd 9,8,7, 6,5,4, 3,2,1
+ninetenor_ninetensor2: dd 8,7,6, 5,4,3, 2,1,9
+ninetenor_ninetensor3: dd 7,6,5, 4,3,2, 1,9,8
+ninetenor_ninetensor4: dd 6,5,4, 3,2,1, 9,8,7
+ninetenor_ninetensor5: dd 5,4,3, 2,1,9, 8,7,6
+ninetenor_ninetensor6: dd 4,3,2, 1,9,8  7,6,5
+ninetenor_ninetensor7: dd 3,2,1, 9,8,7, 6,5,4
+ninetenor_ninetensor8: dd 2,1,9, 8,7,6, 5,4,3
+ninetenor_ninetensor9: dd 1,9,8, 7,6,5, 4,3,2
 
 ; ---------- Ntensor function arrays (3x3) ----------
 Ntensor_Ntensor1: dd 1,0,1, 1,1,1, 1,0,1
@@ -313,4 +324,5 @@ fermat:
     mov rbp, rsp
     xor eax, eax        ; return 0 (though function is void)
     pop rbp
+
     ret
