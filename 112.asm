@@ -5,7 +5,7 @@
 section .data
 align 8
 
-; ---------- det function arrays (2x2) ----------
+; --------- det function arrays (2x2) ---------
 det_det1:   dd 1,0, 0,0
 det_det2:   dd 0,1, 0,0
 det_det3:   dd 0,0, 1,0
@@ -19,19 +19,19 @@ det_det10:  dd 1,0, 1,1
 det_det11:  dd 1,1, 1,0
 det_det12:  dd 1,1, 1,1
 
-; ---------- tri function arrays (3x3) ----------
+; --------- tri function arrays (3x3) ---------
 tri_tri1:   dd 1,0,1, 0,1,0, 0,0,0
 tri_tri2:   dd 0,0,1, 0,1,0, 0,0,1
 tri_tri3:   dd 0,0,0, 0,1,0, 1,0,1
 tri_tri4:   dd 0,0,1, 0,1,0, 0,0,1
 
-; ---------- antitri function arrays (3x3) ----------
+; --------- antitri function arrays (3x3) ---------
 antitri_antitri1: dd 0,1,0, 1,0,1, 1,1,1
 antitri_antitri2: dd 1,1,0, 1,0,1, 1,1,0
 antitri_antitri3: dd 1,1,1, 1,0,1, 0,1,0
 antitri_antitri4: dd 0,1,1, 1,0,1, 0,1,1   ; note: declared as 3x3 despite name
 
-; ---------- one function arrays (anti-diagonal) ----------
+; --------- one function arrays (anti-diagonal) ---------
 one_one01:  dd 1
 one_one02:  dd 0,1, 1,0
 one_one03:  dd 0,0,1, 0,1,0, 1,0,0
@@ -42,7 +42,7 @@ one_one07:  dd 0,0,0,0,0,0,1, 0,0,0,0,0,1,0, 0,0,0,0,1,0,0, 0,0,0,1,0,0,0, 0,0,1
 one_one08:  dd 0,0,0,0,0,0,0,1, 0,0,0,0,0,0,1,0, 0,0,0,0,0,1,0,0, 0,0,0,0,1,0,0,0, 0,0,0,1,0,0,0,0, 0,0,1,0,0,0,0,0, 0,1,0,0,0,0,0,0, 1,0,0,0,0,0,0,0
 one_one09:  dd 0,0,0,0,0,0,0,0,1, 0,0,0,0,0,0,0,1,0, 0,0,0,0,0,0,1,0,0, 0,0,0,0,0,1,0,0,0, 0,0,0,0,1,0,0,0,0, 0,0,0,1,0,0,0,0,0, 0,0,1,0,0,0,0,0,0, 0,1,0,0,0,0,0,0,0, 1,0,0,0,0,0,0,0,0
 
-; ---------- oppoone function arrays (identity) ----------
+; --------- oppoone function arrays (identity) ---------
 oppoone_one1: dd 1
 oppoone_one2: dd 1,0, 0,1
 oppoone_one3: dd 1,0,0, 0,1,0, 0,0,1
@@ -53,7 +53,7 @@ oppoone_one7: dd 1,0,0,0,0,0,0, 0,1,0,0,0,0,0, 0,0,1,0,0,0,0, 0,0,0,1,0,0,0, 0,0
 oppoone_one8: dd 1,0,0,0,0,0,0,0, 0,1,0,0,0,0,0,0, 0,0,1,0,0,0,0,0, 0,0,0,1,0,0,0,0, 0,0,0,0,1,0,0,0, 0,0,0,0,0,1,0,0, 0,0,0,0,0,0,1,0, 0,0,0,0,0,0,0,1
 oppoone_one9: dd 1,0,0,0,0,0,0,0,0, 0,1,0,0,0,0,0,0,0, 0,0,1,0,0,0,0,0,0, 0,0,0,1,0,0,0,0,0, 0,0,0,0,1,0,0,0,0, 0,0,0,0,0,1,0,0,0, 0,0,0,0,0,0,1,0,0, 0,0,0,0,0,0,0,1,0, 0,0,0,0,0,0,0,0,1
 
-; ---------- pyramid function arrays ----------
+; --------- pyramid function arrays ---------
 pyramid_pyramid3:  dd 1,1,1, 1,2,1, 1,1,1
 pyramid_pyramid4:  dd 1,1,1,1, 1,2,2,1, 1,2,2,1, 1,1,1,1
 pyramid_pyramid5:  dd 1,1,1,1,1, 1,2,2,2,1, 1,2,3,2,1, 1,2,2,2,1, 1,1,1,1,1
@@ -62,7 +62,7 @@ pyramid_pyramid7:  dd 1,1,1,1,1,1,1, 1,2,2,2,2,2,1, 1,2,3,3,3,2,1, 1,2,3,4,3,2,1
 pyramid_pyramid8:  dd 1,1,1,1,1,1,1,1, 1,2,2,2,2,2,2,1, 1,2,3,3,3,3,2,1, 1,2,3,4,4,3,2,1, 1,2,3,4,4,3,2,1, 1,2,3,3,3,3,2,1, 1,2,2,2,2,2,2,1, 1,1,1,1,1,1,1,1
 pyramid_pyramid9:  dd 1,1,1,1,1,1,1,1,1, 1,2,2,2,2,2,2,2,1, 1,2,3,3,3,3,3,2,1, 1,2,3,4,4,4,3,2,1, 1,2,3,4,5,4,3,2,1, 1,2,3,4,4,4,3,2,1, 1,2,3,3,3,3,3,2,1, 1,2,2,2,2,2,2,2,1, 1,1,1,1,1,1,1,1,1
 
-; ---------- antipyramid function arrays ----------
+; --------- antipyramid function arrays ---------
 antipyramid_pyramid21:   dd 2,2,2, 2,1,2, 2,2,2
 antipyramid_pyramid211:  dd 2,2,2,2, 2,1,1,2, 2,1,1,2, 2,2,2,2
 antipyramid_pyramid321:  dd 3,3,3,3,3, 3,2,2,2,3, 3,2,1,2,3, 3,2,2,2,3, 3,3,3,3,3
@@ -71,7 +71,7 @@ antipyramid_pyramid432:  dd 4,4,4,4,4,4,4, 4,3,3,3,3,3,4, 4,3,2,2,2,3,4, 4,3,2,1
 antipyramid_pyramid4321: dd 4,4,4,4,4,4,4,4, 4,3,3,3,3,3,3,4, 4,3,2,2,2,2,3,4, 4,3,2,1,1,2,3,4, 4,3,2,1,1,2,3,4, 4,3,2,2,2,2,3,4, 4,3,3,3,3,3,3,4, 4,4,4,4,4,4,4,4
 antipyramid_pyramid54321: dd 5,5,5,5,5,5,5,5,5, 5,4,4,4,4,4,4,4,5, 5,4,3,3,3,3,3,4,5, 5,4,3,2,2,2,3,4,5, 5,4,3,2,1,2,3,4,5, 5,4,3,2,2,2,3,4,5, 5,4,3,3,3,3,3,4,5, 5,4,4,4,4,4,4,4,5, 5,5,5,5,5,5,5,5,5
 
-; ---------- square function arrays (border 1, inside 0) ----------
+; --------- square function arrays (border 1, inside 0) ---------
 square_square3: dd 1,1,1, 1,0,1, 1,1,1
 square_square4: dd 1,1,1,1, 1,0,0,1, 1,0,0,1, 1,1,1,1
 square_square5: dd 1,1,1,1,1, 1,0,0,0,1, 1,0,0,0,1, 1,0,0,0,1, 1,1,1,1,1
@@ -80,7 +80,7 @@ square_square7: dd 1,1,1,1,1,1,1, 1,0,0,0,0,0,1, 1,0,0,0,0,0,1, 1,0,0,0,0,0,1, 1
 square_square8: dd 1,1,1,1,1,1,1,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,1,1,1,1,1,1,1
 square_square9: dd 1,1,1,1,1,1,1,1,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,1,1,1,1,1,1,1,1
 
-; ---------- antisquare function arrays (border 0, inside 1) ----------
+; --------- antisquare function arrays (border 0, inside 1) ---------
 antisquare_square03: dd 0,0,0, 0,1,0, 0,0,0
 antisquare_square04: dd 0,0,0,0, 0,1,1,0, 0,1,1,0, 0,0,0,0
 antisquare_square05: dd 0,0,0,0,0, 0,1,1,1,0, 0,1,1,1,0, 0,1,1,1,0, 0,0,0,0,0
@@ -89,7 +89,7 @@ antisquare_square07: dd 0,0,0,0,0,0,0, 0,1,1,1,1,1,0, 0,1,1,1,1,1,0, 0,1,1,1,1,1
 antisquare_square08: dd 0,0,0,0,0,0,0,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,0,0,0,0,0,0,0
 antisquare_square09: dd 0,0,0,0,0,0,0,0,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,0,0,0,0,0,0,0,0
 
-; ---------- constance string constants ----------
+; --------- constance string constants ---------
 const_DET:          db "det1234 + det5678 + det9101112",0
 const_tri:          db "tri - antitri",0
 const_ONE:          db "one + oppoone",0
@@ -102,7 +102,7 @@ const_Pyramid:      db "pyramid / antipyramid",0
 const_oppoPyramid:  db "antipyramid / pyramid",0
 const_dimPyramid:   db "pyramid - antipyramid",0
 
-; ---------- SUM function "equalities" stored as strings (optional) ----------
+; --------- SUM function "equalities" stored as strings (optional) ---------
 sum_eq1:            db "DET/tri + tri/DET == DETtri + triDET",0
 sum_eq2:            db "DETtri + ONEsquare == squareONE + triDET",0
 sum_eq3:            db "Pyramid = oppoPyramid+dimPyramid",0
@@ -186,4 +186,5 @@ SUM:
     push rbp
     mov rbp, rsp
     pop rbp
+
     ret
