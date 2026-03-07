@@ -5,7 +5,7 @@
 section .data
 align 8
 
-; ---------- det function arrays (2x2) ----------
+; --------- det function arrays (2x2) ---------
 det_det1:   dd 1,0, 0,0
 det_det2:   dd 0,1, 0,0
 det_det3:   dd 0,0, 1,0
@@ -19,19 +19,19 @@ det_det10:  dd 1,0, 1,1
 det_det11:  dd 1,1, 1,0
 det_det12:  dd 1,1, 1,1
 
-; ---------- tri function arrays (3x3) ----------
+; --------- tri function arrays (3x3) ---------
 tri_tri1:   dd 1,0,1, 0,1,0, 0,0,0
 tri_tri2:   dd 0,0,1, 0,1,0, 0,0,1
 tri_tri3:   dd 0,0,0, 0,1,0, 1,0,1
 tri_tri4:   dd 0,0,1, 0,1,0, 0,0,1
 
-; ---------- antitri function arrays (3x3) ----------
+; --------- antitri function arrays (3x3) ---------
 antitri_antitri1: dd 0,1,0, 1,0,1, 1,1,1
 antitri_antitri2: dd 1,1,0, 1,0,1, 1,1,0
 antitri_antitri3: dd 1,1,1, 1,0,1, 0,1,0
 antitri_antitri4: dd 0,1,1, 1,0,1, 0,1,1   ; note: declared as 3x3 despite name
 
-; ---------- one function arrays (anti-diagonal) ----------
+; --------- one function arrays (anti-diagonal) ---------
 one_one01:  dd 1
 one_one02:  dd 0,1, 1,0
 one_one03:  dd 0,0,1, 0,1,0, 1,0,0
@@ -42,7 +42,7 @@ one_one07:  dd 0,0,0,0,0,0,1, 0,0,0,0,0,1,0, 0,0,0,0,1,0,0, 0,0,0,1,0,0,0, 0,0,1
 one_one08:  dd 0,0,0,0,0,0,0,1, 0,0,0,0,0,0,1,0, 0,0,0,0,0,1,0,0, 0,0,0,0,1,0,0,0, 0,0,0,1,0,0,0,0, 0,0,1,0,0,0,0,0, 0,1,0,0,0,0,0,0, 1,0,0,0,0,0,0,0
 one_one09:  dd 0,0,0,0,0,0,0,0,1, 0,0,0,0,0,0,0,1,0, 0,0,0,0,0,0,1,0,0, 0,0,0,0,0,1,0,0,0, 0,0,0,0,1,0,0,0,0, 0,0,0,1,0,0,0,0,0, 0,0,1,0,0,0,0,0,0, 0,1,0,0,0,0,0,0,0, 1,0,0,0,0,0,0,0,0
 
-; ---------- oppoone function arrays (identity) ----------
+; --------- oppoone function arrays (identity) ---------
 oppoone_one1: dd 1
 oppoone_one2: dd 1,0, 0,1
 oppoone_one3: dd 1,0,0, 0,1,0, 0,0,1
@@ -53,7 +53,7 @@ oppoone_one7: dd 1,0,0,0,0,0,0, 0,1,0,0,0,0,0, 0,0,1,0,0,0,0, 0,0,0,1,0,0,0, 0,0
 oppoone_one8: dd 1,0,0,0,0,0,0,0, 0,1,0,0,0,0,0,0, 0,0,1,0,0,0,0,0, 0,0,0,1,0,0,0,0, 0,0,0,0,1,0,0,0, 0,0,0,0,0,1,0,0, 0,0,0,0,0,0,1,0, 0,0,0,0,0,0,0,1
 oppoone_one9: dd 1,0,0,0,0,0,0,0,0, 0,1,0,0,0,0,0,0,0, 0,0,1,0,0,0,0,0,0, 0,0,0,1,0,0,0,0,0, 0,0,0,0,1,0,0,0,0, 0,0,0,0,0,1,0,0,0, 0,0,0,0,0,0,1,0,0, 0,0,0,0,0,0,0,1,0, 0,0,0,0,0,0,0,0,1
 
-; ---------- pyramid function arrays ----------
+; --------- pyramid function arrays ---------
 pyramid_pyramid3:  dd 1,1,1, 1,2,1, 1,1,1
 pyramid_pyramid4:  dd 1,1,1,1, 1,2,2,1, 1,2,2,1, 1,1,1,1
 pyramid_pyramid5:  dd 1,1,1,1,1, 1,2,2,2,1, 1,2,3,2,1, 1,2,2,2,1, 1,1,1,1,1
@@ -62,7 +62,7 @@ pyramid_pyramid7:  dd 1,1,1,1,1,1,1, 1,2,2,2,2,2,1, 1,2,3,3,3,2,1, 1,2,3,4,3,2,1
 pyramid_pyramid8:  dd 1,1,1,1,1,1,1,1, 1,2,2,2,2,2,2,1, 1,2,3,3,3,3,2,1, 1,2,3,4,4,3,2,1, 1,2,3,4,4,3,2,1, 1,2,3,3,3,3,2,1, 1,2,2,2,2,2,2,1, 1,1,1,1,1,1,1,1
 pyramid_pyramid9:  dd 1,1,1,1,1,1,1,1,1, 1,2,2,2,2,2,2,2,1, 1,2,3,3,3,3,3,2,1, 1,2,3,4,4,4,3,2,1, 1,2,3,4,5,4,3,2,1, 1,2,3,4,4,4,3,2,1, 1,2,3,3,3,3,3,2,1, 1,2,2,2,2,2,2,2,1, 1,1,1,1,1,1,1,1,1
 
-; ---------- antipyramid function arrays ----------
+; --------- antipyramid function arrays ---------
 antipyramid_pyramid21:   dd 2,2,2, 2,1,2, 2,2,2
 antipyramid_pyramid211:  dd 2,2,2,2, 2,1,1,2, 2,1,1,2, 2,2,2,2
 antipyramid_pyramid321:  dd 3,3,3,3,3, 3,2,2,2,3, 3,2,1,2,3, 3,2,2,2,3, 3,3,3,3,3
@@ -71,7 +71,7 @@ antipyramid_pyramid432:  dd 4,4,4,4,4,4,4, 4,3,3,3,3,3,4, 4,3,2,2,2,3,4, 4,3,2,1
 antipyramid_pyramid4321: dd 4,4,4,4,4,4,4,4, 4,3,3,3,3,3,3,4, 4,3,2,2,2,2,3,4, 4,3,2,1,1,2,3,4, 4,3,2,1,1,2,3,4, 4,3,2,2,2,2,3,4, 4,3,3,3,3,3,3,4, 4,4,4,4,4,4,4,4
 antipyramid_pyramid54321: dd 5,5,5,5,5,5,5,5,5, 5,4,4,4,4,4,4,4,5, 5,4,3,3,3,3,3,4,5, 5,4,3,2,2,2,3,4,5, 5,4,3,2,1,2,3,4,5, 5,4,3,2,2,2,3,4,5, 5,4,3,3,3,3,3,4,5, 5,4,4,4,4,4,4,4,5, 5,5,5,5,5,5,5,5,5
 
-; ---------- square function arrays (border 1, inside 0) ----------
+; --------- square function arrays (border 1, inside 0) ---------
 square_square3: dd 1,1,1, 1,0,1, 1,1,1
 square_square4: dd 1,1,1,1, 1,0,0,1, 1,0,0,1, 1,1,1,1
 square_square5: dd 1,1,1,1,1, 1,0,0,0,1, 1,0,0,0,1, 1,0,0,0,1, 1,1,1,1,1
@@ -80,7 +80,7 @@ square_square7: dd 1,1,1,1,1,1,1, 1,0,0,0,0,0,1, 1,0,0,0,0,0,1, 1,0,0,0,0,0,1, 1
 square_square8: dd 1,1,1,1,1,1,1,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,1, 1,1,1,1,1,1,1,1
 square_square9: dd 1,1,1,1,1,1,1,1,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,0,0,0,0,0,0,0,1, 1,1,1,1,1,1,1,1,1
 
-; ---------- antisquare function arrays (border 0, inside 1) ----------
+; --------- antisquare function arrays (border 0, inside 1) ---------
 antisquare_square03: dd 0,0,0, 0,1,0, 0,0,0
 antisquare_square04: dd 0,0,0,0, 0,1,1,0, 0,1,1,0, 0,0,0,0
 antisquare_square05: dd 0,0,0,0,0, 0,1,1,1,0, 0,1,1,1,0, 0,1,1,1,0, 0,0,0,0,0
@@ -89,7 +89,7 @@ antisquare_square07: dd 0,0,0,0,0,0,0, 0,1,1,1,1,1,0, 0,1,1,1,1,1,0, 0,1,1,1,1,1
 antisquare_square08: dd 0,0,0,0,0,0,0,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,0, 0,0,0,0,0,0,0,0
 antisquare_square09: dd 0,0,0,0,0,0,0,0,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,1,1,1,1,1,1,1,0, 0,0,0,0,0,0,0,0,0
 
-; ---------- constance string constants ----------
+; --------- constance string constants ---------
 const_DET:          db "det1234 + det5678 + det9101112",0
 const_tri:          db "tri - antitri",0
 const_ONE:          db "one + oppoone",0
@@ -102,7 +102,7 @@ const_Pyramid:      db "pyramid / antipyramid",0
 const_oppoPyramid:  db "antipyramid / pyramid",0
 const_dimPyramid:   db "pyramid - antipyramid",0
 
-; ---------- SUM function "equalities" stored as strings (optional) ----------
+; --------- SUM function "equalities" stored as strings (optional) ---------
 sum_eq1:            db "DET/tri + tri/DET == DETtri + triDET",0
 sum_eq2:            db "DETtri + ONEsquare == squareONE + triDET",0
 sum_eq3:            db "Pyramid = oppoPyramid+dimPyramid",0
@@ -197,25 +197,25 @@ SUM:
 section .data
 align 8
 
-; ---------- Red function arrays (4x4) ----------
+; --------- Red function arrays (4x4) ---------
 red_element1:   dd 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1
 red_element2:   dd 0,1,0,0, 0,0,1,0, 0,0,0,1, 1,0,0,0
 red_element3:   dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 0,0,1,0
 red_element4:   dd 0,0,1,0, 0,0,0,1, 1,0,0,0, 0,1,0,0
 
-; ---------- Green function arrays (4x4) ----------
+; --------- Green function arrays (4x4) ---------
 green_element5:  dd 1,0,1,0, 0,1,0,0, 0,0,1,0, 0,0,0,1
 green_element6:  dd 1,0,0,0, 0,1,0,1, 0,0,1,0, 0,0,0,1
 green_element7:  dd 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,1,0,1
 green_element8:  dd 1,0,0,0, 0,1,0,0, 1,0,1,0, 0,0,0,1
 
-; ---------- Blue function arrays (4x4) ----------
+; --------- Blue function arrays (4x4) ---------
 blue_element9:   dd 0,1,0,1, 1,0,1,0, 0,0,0,1, 0,0,0,0
 blue_element10:  dd 0,1,0,1, 0,0,1,0, 0,1,0,1, 0,0,0,0
 blue_element11:  dd 0,1,0,1, 0,0,1,0, 0,0,0,1, 0,0,1,0
 blue_element12:  dd 0,1,0,1, 0,0,1,0, 0,0,0,1, 1,0,0,0
 
-; ---------- anti function arrays (4x4) ----------
+; --------- anti function arrays (4x4) ---------
 anti_element13:  dd 1,0,1,0, 0,0,0,1, 1,0,0,0, 0,1,0,0
 anti_element14:  dd 0,0,1,0, 0,1,0,1, 1,0,0,0, 0,1,0,0
 anti_element15:  dd 0,0,1,0, 0,0,0,1, 1,0,1,0, 0,1,0,0
@@ -225,7 +225,7 @@ anti_element18:  dd 0,0,0,0, 1,0,1,0, 0,1,0,0, 1,0,1,0
 anti_element19:  dd 0,0,0,0, 1,0,0,0, 0,1,0,1, 0,0,1,0
 anti_element20:  dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 0,0,1,0
 
-; ---------- impact string constants ----------
+; --------- impact string constants ---------
 impact_impact0:  db "element1 + element2 + element3 + element4",0
 impact_impact1:  db "element5 - element6 - element7 - element8",0
 impact_impact2:  db "element9 * element10 * element11 *element12",0
@@ -236,7 +236,7 @@ impact_impact6:  db "impact1 - impact2 + impact3 - impact4",0
 impact_impact7:  db "impact0 / impact1 + impact3 / impact4",0
 impact_impact8:  db "impact1 % impact2 + impact3 % impact4",0
 
-; ---------- tetrahedron constants (note: these are not valid C, but we preserve them) ----------
+; --------- tetrahedron constants (note: these are not valid C, but we preserve them) ---------
 tetra_SphereRadiusx: dd 0.0  ; Placeholder values - actual expressions not evaluated
 tetra_SphereRadiusy: dd 0.0
 tetra_SphereRadiusz: dd 0.0
@@ -485,7 +485,7 @@ tetrahedron:
 section .data
 align 8
 
-; ---------- BigXtensor function arrays (5x5) ----------
+; --------- BigXtensor function arrays (5x5) ---------
 BigXtensor_BigXtensor1: dd 1,0,0,0,1, 0,1,0,1,0, 0,0,1,0,0, 0,1,0,1,0, 1,0,0,0,1
 BigXtensor_BigXtensor2: dd 2,0,0,0,2, 0,2,0,2,0, 0,0,2,0,0, 0,2,0,2,0, 2,0,0,0,2
 BigXtensor_BigXtensor3: dd 3,0,0,0,3, 0,3,0,3,0, 0,0,3,0,0, 0,3,0,3,0, 3,0,0,0,3
@@ -496,7 +496,7 @@ BigXtensor_BigXtensor7: dd 7,0,0,0,7, 0,7,0,7,0, 0,0,7,0,0, 0,7,0,7,0, 7,0,0,0,7
 BigXtensor_BigXtensor8: dd 8,0,0,0,8, 0,8,0,8,0, 0,0,8,0,0, 0,8,0,8,0, 8,0,0,0,8
 BigXtensor_BigXtensor9: dd 9,0,0,0,9, 0,9,0,9,0, 0,0,9,0,0, 9,9,0,9,0, 9,0,0,0,9
 
-; ---------- BigYtensor function arrays (5x5) ----------
+; --------- BigYtensor function arrays (5x5) ---------
 BigYtensor_BigYtensor1: dd 1,0,0,0,1, 0,1,0,1,0, 0,0,1,0,0, 0,0,1,0,0, 0,0,1,0,0
 BigYtensor_BigYtensor2: dd 2,0,0,0,2, 0,2,0,2,0, 0,0,2,0,0, 0,0,2,0,0, 0,0,2,0,0
 BigYtensor_BigYtensor3: dd 3,0,0,0,3, 0,3,0,3,0, 0,0,3,0,0, 0,0,3,0,0, 0,0,3,0,0
@@ -507,7 +507,7 @@ BigYtensor_BigYtensor7: dd 7,0,0,0,7, 0,7,0,7,0, 0,0,7,0,0, 0,0,7,0,0, 0,0,7,0,0
 BigYtensor_BigYtensor8: dd 8,0,0,0,8, 0,8,0,8,0, 0,0,8,0,0, 0,0,8,0,0, 0,0,8,0,0
 BigYtensor_BigYtensor9: dd 9,0,0,0,9, 0,9,0,9,0, 0,0,9,0,0, 0,0,9,0,0, 0,0,9,0,0
 
-; ---------- BigZtensor function arrays (5x5) ----------
+; --------- BigZtensor function arrays (5x5) ---------
 BigZtensor_BigZtensor1: dd 1,1,1,1,1, 0,0,0,1,0, 0,0,1,0,0, 0,1,0,0,0, 1,1,1,1,1
 BigZtensor_BigZtensor2: dd 2,2,2,2,2, 0,0,0,2,0, 0,0,2,0,0, 0,2,0,0,0, 2,2,2,2,2
 BigZtensor_BigZtensor3: dd 3,3,3,3,3, 0,0,0,3,0, 0,0,3,0,0, 0,3,0,0,0, 3,3,3,3,3
@@ -518,7 +518,7 @@ BigZtensor_BigZtensor7: dd 7,7,7,7,7, 0,0,0,7,0, 0,0,7,0,0, 0,7,0,0,0, 7,7,7,7,7
 BigZtensor_BigZtensor8: dd 8,8,8,8,8, 0,0,0,8,0, 0,0,8,0,0, 0,8,0,0,0, 8,8,8,8,8
 BigZtensor_BigZtensor9: dd 9,9,9,9,9, 0,0,0,9,0, 0,0,9,0,0, 0,9,0,0,0, 9,9,9,9,9
 
-; ---------- midxtensor function arrays (4x4) ----------
+; --------- midxtensor function arrays (4x4) ---------
 midxtensor_midxtensor1: dd 1,0,0,1, 0,1,1,0, 0,1,1,0, 1,0,0,1
 midxtensor_midxtensor2: dd 2,0,0,2, 0,2,2,0, 0,2,2,0, 2,0,0,2
 midxtensor_midxtensor3: dd 3,0,0,3, 0,3,3,0, 0,3,3,0, 3,0,0,3
@@ -529,7 +529,7 @@ midxtensor_midxtensor7: dd 7,0,0,7, 0,7,7,0, 0,7,7,0, 7,0,0,7
 midxtensor_midxtensor8: dd 8,0,0,8, 0,8,8,0, 0,8,8,0, 8,0,0,8
 midxtensor_midxtensor9: dd 9,0,0,9, 0,9,9,0, 0,9,9,0, 9,0,0,9
 
-; ---------- midytensor function arrays (4x4) ----------
+; --------- midytensor function arrays (4x4) ---------
 midytensor_midytensor1: dd 1,0,0,1, 0,1,1,0, 0,1,1,0, 0,1,1,0
 midytensor_midytensor2: dd 2,0,0,2, 0,2,2,0, 0,2,2,0, 0,2,2,0
 midytensor_midytensor3: dd 3,0,0,3, 0,3,3,0, 0,3,3,0, 0,3,3,0
@@ -540,7 +540,7 @@ midytensor_midytensor7: dd 7,0,0,7, 0,7,7,0, 0,7,7,0, 0,7,7,0
 midytensor_midytensor8: dd 8,0,0,8, 0,8,8,0, 0,8,8,0, 0,8,8,0
 midytensor_midytensor9: dd 9,0,0,9, 0,9,9,0, 0,9,9,0, 0,9,9,0
 
-; ---------- midztensor function arrays (4x4) ----------
+; --------- midztensor function arrays (4x4) ---------
 midztensor_midztensor1: dd 1,1,1,1, 0,0,1,0, 0,1,0,0, 1,1,1,1
 midztensor_midztensor2: dd 2,2,2,2, 0,0,2,0, 0,2,0,0, 2,2,2,2
 midztensor_midztensor3: dd 3,3,3,3, 0,0,3,0, 0,3,0,0, 3,3,3,0
@@ -551,7 +551,7 @@ midztensor_midztensor7: dd 7,7,7,7, 0,0,7,0, 0,7,0,0, 7,7,7,7
 midztensor_midztensor8: dd 8,8,8,8, 0,0,8,0, 0,8,0,0, 8,8,8,8
 midztensor_midztensor9: dd 9,9,9,9, 0,0,9,0, 0,9,0,0, 9,9,9,9
 
-; ---------- smallxtensor function arrays (3x3) ----------
+; --------- smallxtensor function arrays (3x3) ---------
 smallxtensor_smallxtensor1: dd 1,0,1, 0,1,0, 1,0,1
 smallxtensor_smallxtensor2: dd 2,0,2, 0,2,0, 2,0,2
 smallxtensor_smallxtensor3: dd 3,0,3, 0,3,0, 3,0,3
@@ -562,7 +562,7 @@ smallxtensor_smallxtensor7: dd 7,0,7, 0,7,0, 7,0,7
 smallxtensor_smallxtensor8: dd 8,0,8, 0,8,0, 8,0,8
 smallxtensor_smallxtensor9: dd 9,0,9, 0,9,0, 9,0,9
 
-; ---------- smallytensor function arrays (3x3) ----------
+; --------- smallytensor function arrays (3x3) ---------
 smallytensor_smallytensor1: dd 1,0,1, 0,1,0, 0,1,0
 smallytensor_smallytensor2: dd 2,0,2, 0,2,0, 0,2,0
 smallytensor_smallytensor3: dd 3,0,3, 0,3,0, 0,3,0
@@ -573,7 +573,7 @@ smallytensor_smallytensor7: dd 7,0,7, 0,7,0, 0,7,0
 smallytensor_smallytensor8: dd 8,0,8, 0,8,0, 0,8,0
 smallytensor_smallytensor9: dd 9,0,9, 0,9,0, 0,9,0
 
-; ---------- smallztensor function arrays (3x3) ----------
+; --------- smallztensor function arrays (3x3) ---------
 smallztensor_smallztensor:  dd 1,1,1, 0,1,0, 1,1,1
 smallztensor_smallztensor2: dd 2,2,2, 0,2,0, 2,2,2
 smallztensor_smallztensor3: dd 3,3,3, 0,3,0, 3,3,3
@@ -584,7 +584,7 @@ smallztensor_smallztensor7: dd 7,7,7, 0,7,0, 7,7,7
 smallztensor_smallztensor8: dd 8,8,8, 0,8,0, 8,8,8
 smallztensor_smallztensor9: dd 9,9,9, 0,9,0, 9,9,9
 
-; ---------- onetenor function arrays (3x3) ----------
+; --------- onetenor function arrays (3x3) ---------
 onetenor_onetenor1: dd 1,2,3, 4,5,6, 7,8,9
 onetenor_onetensor2: dd 9,1,2, 3,4,5, 6,7,8
 onetenor_onetensor3: dd 8,9,1, 2,3,4, 5,6,7
@@ -592,10 +592,21 @@ onetenor_onetensor4: dd 7,8,9, 1,2,3, 4,5,6
 onetenor_onetensor5: dd 6,7,8, 9,1,2, 3,4,5
 onetenor_onetensor6: dd 5,6,7, 8,9,1, 2,3,4
 onetenor_onetensor7: dd 4,5,6, 7,8,9, 1,2,3
-onetenor_onetnsor8: dd 3,4,5, 6,7,8, 9,1,2
+onetenor_onetensor8: dd 3,4,5, 6,7,8, 9,1,2
 onetenor_onetensor9: dd 2,3,4, 5,6,7, 8,9,1
 
-; ---------- Ntensor function arrays (3x3) ----------
+; --------- ninetenor function arrays (3x3) ---------
+ninetenor_ninetensor1: dd 9,8,7, 6,5,4, 3,2,1
+ninetenor_ninetensor2: dd 8,7,6, 5,4,3, 2,1,9
+ninetenor_ninetensor3: dd 7,6,5, 4,3,2, 1,9,8
+ninetenor_ninetensor4: dd 6,5,4, 3,2,1, 9,8,7
+ninetenor_ninetensor5: dd 5,4,3, 2,1,9, 8,7,6
+ninetenor_ninetensor6: dd 4,3,2, 1,9,8  7,6,5
+ninetenor_ninetensor7: dd 3,2,1, 9,8,7, 6,5,4
+ninetenor_ninetensor8: dd 2,1,9, 8,7,6, 5,4,3
+ninetenor_ninetensor9: dd 1,9,8, 7,6,5, 4,3,2
+
+; --------- Ntensor function arrays (3x3) ---------
 Ntensor_Ntensor1: dd 1,0,1, 1,1,1, 1,0,1
 Ntensor_Ntensor2: dd 2,0,2, 2,2,2, 2,0,2
 Ntensor_Ntensor3: dd 3,0,3, 3,3,3, 3,0,3
@@ -606,7 +617,7 @@ Ntensor_Ntensor7: dd 7,0,7, 7,7,7, 7,0,7
 Ntensor_Ntensor8: dd 8,0,8, 8,8,8, 8,0,8
 Ntensor_Ntensor9: dd 9,0,9, 9,9,9, 9,0,9
 
-; ---------- NNtensor function arrays (4x4) ----------
+; --------- NNtensor function arrays (4x4) ---------
 NNtensor_NNtensor1: dd 1,0,0,1, 1,1,0,1, 1,0,1,1, 1,0,0,1
 NNtensor_NNtensor2: dd 2,0,0,2, 2,2,0,2, 2,0,2,2, 2,0,0,2
 NNtensor_NNtensor3: dd 3,0,0,3, 3,3,0,3, 3,0,3,3, 3,0,0,3
@@ -617,7 +628,7 @@ NNtensor_NNtensor7: dd 7,0,0,7, 7,7,0,7, 7,0,7,7, 7,0,0,7
 NNtensor_NNtensor8: dd 8,0,0,8, 8,8,0,8, 8,0,8,8, 8,0,8,8
 NNtensor_NNtensor9: dd 9,0,0,9, 9,9,0,9, 9,0,9,9, 9,0,9,9
 
-; ---------- NNNtensor function arrays (5x5) ----------
+; --------- NNNtensor function arrays (5x5) ---------
 NNNtensor_NNNtensor1: dd 1,0,0,0,1, 1,1,0,0,1, 1,0,1,0,1, 1,0,0,1,1, 1,0,0,0,1
 NNNtensor_NNNtensor2: dd 2,0,0,0,2, 2,2,0,0,2, 2,0,2,0,2, 2,0,0,2,2, 2,0,0,0,2
 NNNtensor_NNNtensor3: dd 3,0,0,0,3, 3,3,0,0,3, 3,0,3,0,3, 3,0,0,3,3, 3,0,0,0,3
@@ -628,7 +639,7 @@ NNNtensor_NNNtensor7: dd 7,0,0,0,7, 7,7,0,0,7, 7,0,7,0,7, 7,0,0,7,7, 7,0,0,0,7
 NNNtensor_NNNtensor8: dd 8,0,0,0,8, 8,8,0,0,8, 8,0,8,0,8, 8,0,0,8,8, 8,0,0,0,8
 NNNtensor_NNNtensor9: dd 9,0,0,0,9, 9,9,0,0,9, 9,0,9,0,9, 9,0,0,9,9, 9,0,0,0,9
 
-; ---------- Nulltensor function arrays ----------
+; --------- Nulltensor function arrays ---------
 Nulltensor_Nulltensor:   dd 1
 Nulltensor_Nulltensor2:  dd 2,2, 2,2
 Nulltensor_Nulltensor3:  dd 3,3,3, 3,3,3, 3,3,3
@@ -639,7 +650,7 @@ Nulltensor_Nulltensor7:  dd 7,7,7,7,7,7,7, 7,7,7,7,7,7,7, 7,7,7,7,7,7,7, 7,7,7,7
 Nulltensor_Nulltensor8:  dd 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8, 8,8,8,8,8,8,8,8
 Nulltensor_Nulltensor9:  dd 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9, 9,9,9,9,9,9,9,9,9
 
-; ---------- zerotensor function arrays (all zeros) ----------
+; --------- zerotensor function arrays (all zeros) ---------
 zerotensor_ninetensor1: dd 0
 zerotensor_ninetensor2: dd 0,0, 0,0
 zerotensor_ninetensor3: dd 0,0,0, 0,0,0, 0,0,0
@@ -650,7 +661,7 @@ zerotensor_ninetensor7: dd 0,0,0,0,0,0,0, 0,0,0,0,0,0,0, 0,0,0,0,0,0,0, 0,0,0,0,
 zerotensor_ninetensor8: dd 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
 zerotensor_ninetensor9: dd 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0
 
-; ---------- fermat string constants ----------
+; --------- fermat string constants ---------
 fermat_X:               db "BIgXtensor + midxtensor + smallxtensor",0
 fermat_Y:               db "BigYtensor + midytensor + smallytensor",0
 fermat_Z:               db "BigZtensor + midztensor + smallztensor",0
@@ -792,5 +803,7 @@ fermat:
     push rbp
     mov rbp, rsp
     xor eax, eax        ; return 0 (though function is void)
+    pop rbp
+    ret
     pop rbp
     ret
