@@ -45,13 +45,13 @@ impact_impact7:  db "impact0 / impact1 + impact3 / impact4",0
 impact_impact8:  db "impact1 % impact2 + impact3 % impact4",0
 
 ; ---------- tetrahedron constants (note: these are not valid C, but we preserve them) ----------
-tetra_SphereRadiusx: dd 0.0  ; Placeholder values - actual expressions not evaluated
-tetra_SphereRadiusy: dd 0.0
-tetra_SphereRadiusz: dd 0.0
+tetra_SphereRadiusx: dd 1.0  ; Placeholder values - actual expressions not evaluated
+tetra_SphereRadiusy: dd 1.0
+tetra_SphereRadiusz: dd 1.0
 tetra_XYZTRed:       dd 0.0, 0.0, 1.0  ; (0,0,1)
-tetra_XYZTGreen:     dd 0.0, 0.0, 0.0  ; Placeholder for acos(-1/3) - not computed
-tetra_XYZTBlue:      dd 0.0, 0.0, 0.0  ; Placeholder
-tetra_XYZTanti:      dd 0.0, 0.0, 0.0  ; Placeholder
+tetra_XYZTGreen:     dd 1/3, 0.0, 0.0  ; Placeholder for acos(-1/3) - not computed
+tetra_XYZTBlue:      dd 0.0, 1/3, 0.0  ; Placeholder
+tetra_XYZTanti:      dd 0.0, 0.0, 1/3  ; Placeholder
 
 section .text
 global Red, Green, Blue, anti, CH4, C5H12, C17H36, C2H4, C6H8, C14H16, C2H2, C4H2, C6H2, impact, tetrahedron
