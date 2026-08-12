@@ -661,6 +661,52 @@ zerotensor_ninetensor7: dd 0,0,0,0,0,0,0, 0,0,0,0,0,0,0, 0,0,0,0,0,0,0, 0,0,0,0,
 zerotensor_ninetensor8: dd 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
 zerotensor_ninetensor9: dd 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0,0
 
+; ---- innertensor (pseudo-code, interpreted as 9 arrays of 4x4) ----
+innertensor1: dd 0,0,0,0, 0,1,1,0, 0,1,1,0, 0,0,0,0
+innertensor2: dd 1,1,1,1, 1,2,2,1, 1,2,2,1, 1,1,1,1
+innertensor3: dd 2,2,2,2, 2,3,3,2, 2,3,3,2, 2,2,2,2
+innertensor4: dd 3,3,3,3, 3,4,4,3, 3,4,4,3, 3,3,3,3
+innertensor5: dd 4,4,4,4, 4,3,3,4, 4,3,3,4, 4,4,4,4
+innertensor6: dd 5,5,5,5, 5,4,4,5, 5,4,4,5, 5,5,5,5
+innertensor7: dd 6,6,6,6, 6,7,7,6, 6,7,7,6, 6,6,6,6
+innertensor8: dd 7,7,7,7, 7,8,8,7, 7,8,8,7, 7,7,7,7
+innertensor9: dd 8,8,8,8, 8,9,9,8, 8,9,9,8, 8,8,8,8
+
+; ---- outertensor (pseudo-code) ----
+outertensor1: dd 1,1,1,1, 1,0,0,1, 1,0,0,1, 1,1,1,1
+outertensor2: dd 2,2,2,2, 2,1,1,2, 2,1,1,2, 2,2,2,2
+outertensor3: dd 3,3,3,3, 3,2,2,3, 3,2,2,3, 3,3,3,3
+outertensor4: dd 4,4,4,4, 4,3,3,4, 4,3,3,4, 4,4,4,4
+outertensor5: dd 5,5,5,5, 5,4,4,5, 5,4,4,5, 5,5,5,5
+outertensor6: dd 6,6,6,6, 6,5,5,6, 6,5,5,6, 6,6,6,6
+outertensor7: dd 7,7,7,7, 7,6,6,7, 7,6,6,7, 7,7,7,7
+outertensor8: dd 8,8,8,8, 8,7,7,8, 8,7,7,8, 8,8,8,8
+outertensor9: dd 9,9,9,9, 9,8,8,9, 9,8,8,9, 9,9,9,9
+
+; ---- inoutensor (pseudo-code, 4 arrays of 5x5) ----
+inoutensor1: dd 25,10,11,12,13, 24,9,2,3,14, 23,8,1,4,15, 22,7,6,5,16, 21,20,19,18,17
+inoutensor2: dd 21,22,23,24,25, 20,7,8,9,10, 19,6,1,2,11, 18,5,4,3,12, 17,16,15,14,13
+inoutensor3: dd 17,18,19,20,21, 16,5,6,7,22, 15,4,1,8,23, 14,3,2,9,24, 13,12,11,10,25
+inoutensor4: dd 13,14,15,16,17, 12,3,4,5,18, 11,2,1,6,19, 10,9,8,7,20, 25,24,23,22,21
+
+; ---- outintensor (pseudo-code, 4 arrays of 5x5) ----
+outintensor1: dd 1,2,3,4,5, 16,17,18,19,6, 15,24,25,20,7, 14,23,22,21,8, 13,12,11,10,9
+outintensor2: dd 13,14,15,16,1, 12,23,24,17,2, 11,22,25,18,3, 10,21,20,19,4, 9,8,7,6,5
+outintensor3: dd 9,10,11,12,13, 8,21,22,23,14, 7,20,25,24,15, 6,19,18,17,16, 5,4,3,2,1
+outintensor4: dd 5,6,7,8,9, 4,19,20,21,10, 3,18,25,22,11, 2,17,24,23,12, 1,16,15,14,13
+
+; ---- antiinoutensor (pseudo-code, 4 arrays of 5x5) ----
+antiinoutensor1: dd 13,12,11,10,25, 14,3,2,9,24, 15,4,1,8,23, 16,5,6,7,22, 17,18,19,20,21 
+antiinoutensor2: dd 25,24,23,22,21, 10,9,8,7,20, 1,12,1,6,19, 12,3,4,5,18, 13,14,15,16,17
+antiinoutensor3: dd 21,20,19,18,17, 22,7,6,5,16, 23,8,1,4,15, 24,9,2,3,14, 25,10,11,12,13
+antiinoutensor4: dd 17,16,15,14,13, 18,5,4,3,12, 19,6,1,2,11, 20,7,8,9,10, 21,22,23,24,25
+
+; ---- antioutintensor (pseudo-code, 4 arrays of 5x5) ----
+antioutintensor1: dd 1,16,15,14,13, 2,17,24,23,12, 3,18,25,22,11, 4,19,20,21,10, 5,6,7,8,9
+antioutintensor2: dd 13,12,11,10,9, 14,23,22,21,8, 15,24,25,20,7, 16,17,18,19,6, 1,2,3,4,5
+antioutintensor3: dd 9,8,7,6,5, 10,21,20,19,4, 11,22,25,18,3, 12,23,24,17,2, 13,14,15,16,1
+antioutintensor4: dd 5,4,3,2,1, 6,19,18,17,16, 7,20,25,24,15, 8,21,22,23,14, 9,10,11,12,13
+
 ; --------- fermat string constants ---------
 fermat_X:               db "BIgXtensor + midxtensor + smallxtensor",0
 fermat_Y:               db "BigYtensor + midytensor + smallytensor",0
@@ -676,6 +722,7 @@ fermat_NNNNtensor_eq:   db "NNNNtensor = Nulltensor",0
 section .text
 global BigXtensor, BigYtensor, BigZtensor, midxtensor, midytensor, midztensor
 global smallxtensor, smallytensor, smallztensor, onetenor, Ntensor, NNtensor, NNNtensor
+global innertensor, outertensor, inouttensor, outintensor, antiinouttensor, antioutintensor
 global Nulltensor, zerotensor, fermat
 
 ; Function BigXtensor - just returns (arrays are static data)
