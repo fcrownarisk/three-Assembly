@@ -22,9 +22,9 @@ global Nulltensor
 global zerotensor
 global innertensor
 global outertensor
-global inoutensor
+global inouttensor
 global outintensor
-global antiinoutensor
+global antiinouttensor
 global antioutintensor
 global fermat
 
@@ -2842,13 +2842,13 @@ outertensor:
     leave
     ret
 
-; ---------- inoutensor ----------
+; ---------- inouttensor ----------
 inoutensor:
     push rbp
     mov rbp, rsp
     sub rsp, 400          ; 4 * 100 bytes
 
-    ; inoutensor1[5][5]
+    ; inouttensor1[5][5]
     mov dword [rbp-400], 25
     mov dword [rbp-396], 10
     mov dword [rbp-392], 11
@@ -2875,7 +2875,7 @@ inoutensor:
     mov dword [rbp-308], 18
     mov dword [rbp-304], 17
 
-    ; inoutensor2 at -300
+    ; inouttensor2 at -300
     mov dword [rbp-300], 21
     mov dword [rbp-296], 22
     mov dword [rbp-292], 23
@@ -2902,7 +2902,7 @@ inoutensor:
     mov dword [rbp-208], 14
     mov dword [rbp-204], 13
 
-    ; inoutensor3 at -200
+    ; inouttensor3 at -200
     mov dword [rbp-200], 17
     mov dword [rbp-196], 18
     mov dword [rbp-192], 19
@@ -2929,7 +2929,7 @@ inoutensor:
     mov dword [rbp-108], 10
     mov dword [rbp-104], 25
 
-    ; inoutensor4 at -100
+    ; inouttensor4 at -100
     mov dword [rbp-100], 13
     mov dword [rbp-96], 14
     mov dword [rbp-92], 15
@@ -3078,13 +3078,13 @@ outintensor:
     leave
     ret
 
-; ---------- antiinoutensor ----------
+; ---------- antiinouttensor ----------
 antiinoutensor:
     push rbp
     mov rbp, rsp
     sub rsp, 400
 
-    ; antiinoutensor1
+    ; antiinouttensor1
     mov dword [rbp-400], 13
     mov dword [rbp-396], 12
     mov dword [rbp-392], 11
@@ -3111,7 +3111,7 @@ antiinoutensor:
     mov dword [rbp-308], 20
     mov dword [rbp-304], 21
 
-    ; antiinoutensor2 at -300
+    ; antiinouttensor2 at -300
     mov dword [rbp-300], 25
     mov dword [rbp-296], 24
     mov dword [rbp-292], 23
@@ -3138,7 +3138,7 @@ antiinoutensor:
     mov dword [rbp-208], 16
     mov dword [rbp-204], 17
 
-    ; antiinoutensor3 at -200
+    ; antiinouttensor3 at -200
     mov dword [rbp-200], 21
     mov dword [rbp-196], 20
     mov dword [rbp-192], 19
@@ -3165,7 +3165,7 @@ antiinoutensor:
     mov dword [rbp-108], 12
     mov dword [rbp-104], 13
 
-    ; antiinoutensor4 at -100
+    ; antiinouttensor4 at -100
     mov dword [rbp-100], 17
     mov dword [rbp-96], 16
     mov dword [rbp-92], 15
@@ -3196,13 +3196,13 @@ antiinoutensor:
     leave
     ret
 
-; ---------- antioutintensor ----------
+; ---------- antioutinttensor ----------
 antioutintensor:
     push rbp
     mov rbp, rsp
     sub rsp, 400
 
-    ; antioutintensor1
+    ; antioutinttensor1
     mov dword [rbp-400], 1
     mov dword [rbp-396], 16
     mov dword [rbp-392], 15
@@ -3229,7 +3229,7 @@ antioutintensor:
     mov dword [rbp-308], 8
     mov dword [rbp-304], 9
 
-    ; antioutintensor2 at -300
+    ; antioutinttensor2 at -300
     mov dword [rbp-300], 13
     mov dword [rbp-296], 12
     mov dword [rbp-292], 11
@@ -3256,7 +3256,7 @@ antioutintensor:
     mov dword [rbp-208], 4
     mov dword [rbp-204], 5
 
-    ; antioutintensor3 at -200
+    ; antioutinttensor3 at -200
     mov dword [rbp-200], 9
     mov dword [rbp-196], 8
     mov dword [rbp-192], 7
@@ -3283,7 +3283,7 @@ antioutintensor:
     mov dword [rbp-108], 16
     mov dword [rbp-104], 1
 
-    ; antioutintensor4 at -100
+    ; antioutinttensor4 at -100
     mov dword [rbp-100], 5
     mov dword [rbp-96], 4
     mov dword [rbp-92], 3
