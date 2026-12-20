@@ -30,19 +30,19 @@ anti_element15:  dd 0,0,1,0, 0,0,0,1, 1,0,1,0, 0,1,0,0
 anti_element16:  dd 0,0,1,0, 0,0,0,1, 1,0,0,0, 0,1,0,1
 anti_element17:  dd 0,1,0,0, 1,0,0,0, 0,1,0,0, 1,0,1,0
 anti_element18:  dd 0,0,0,0, 1,0,1,0, 0,1,0,0, 1,0,1,0
-anti_element19:  dd 0,0,0,0, 1,0,0,0, 0,1,0,1, 0,0,1,0
-anti_element20:  dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 1,0,1,0
+anti_element19:  dd 0,0,0,0, 1,0,0,0, 0,1,0,1, 1,0,1,0
+anti_element20:  dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 0,0,1,0
 
 ; ---------- impact string constants ----------
-impact_impact0:  db "element1 + element2 + element3 + element4",0
-impact_impact1:  db "element5 - element6 - element7 - element8",0
-impact_impact2:  db "element9 * element10 * element11 *element12",0
-impact_impact3:  db "element13 / element14 / element15 /  element16",0
-impact_impact4:  db "element17 % element18 % element19 % element20",0
-impact_impact5:  db "impact0 * impact1 + impact2 * impact3",0
-impact_impact6:  db "impact1 - impact2 + impact3 - impact4",0
-impact_impact7:  db "impact0 / impact1 + impact3 / impact4",0
-impact_impact8:  db "impact1 % impact2 + impact3 % impact4",0
+impact_impact0:  db "element1 + element2 + element3 + element4"
+impact_impact1:  db "element5 - element6 - element7 - element8"
+impact_impact2:  db "element9 * element10 * element11 *element12"
+impact_impact3:  db "element13 / element14 / element15 /  element16"
+impact_impact4:  db "element17 % element18 % element19 % element20"
+impact_impact5:  db "impact0 * impact1 + impact2 * impact3"
+impact_impact6:  db "impact1 - impact2 + impact3 - impact4"
+impact_impact7:  db "impact0 / impact1 + impact3 / impact4"
+impact_impact8:  db "impact1 % impact2 + impact3 % impact4"
 
 ; ---------- tetrahedron constants (note: these are not valid C, but we preserve them) ----------
 tetra_SphereRadiusx: dd 1.0  ; Placeholder values - actual expressions not evaluated
