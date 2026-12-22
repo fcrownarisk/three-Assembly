@@ -31,7 +31,7 @@ anti_element16:  dd 0,0,1,0, 0,0,0,1, 1,0,0,0, 0,1,0,1
 anti_element17:  dd 0,1,0,0, 1,0,0,0, 0,1,0,0, 1,0,1,0
 anti_element18:  dd 0,0,0,0, 1,0,1,0, 0,1,0,0, 1,0,1,0
 anti_element19:  dd 0,0,0,0, 1,0,0,0, 0,1,0,1, 1,0,1,0
-anti_element20:  dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 0,0,1,0
+anti_element20:  dd 0,0,0,1, 1,0,0,0, 0,1,0,0, 1,0,1,0
 
 ; ---------- impact string constants ----------
 impact_impact0:  db "element1 + element2 + element3 + element4"
